@@ -41,6 +41,22 @@ const Navbar = () => {
           Hire
         </NavLink>
       </li>
+      <li>
+        <NavLink
+          to="/predict"
+          className={({ isActive }) => (isActive ? activeClass : "")}
+        >
+          Predict Crop
+        </NavLink>
+      </li>
+      <li>
+        <NavLink
+          to="/disease-detect"
+          className={({ isActive }) => (isActive ? activeClass : "")}
+        >
+          Find Disease
+        </NavLink>
+      </li>
     </>
   );
 

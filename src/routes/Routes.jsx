@@ -7,6 +7,8 @@ import AuthLayout from "../layout/AuthLayout";
 import Login from "../pages/Auth/Login";
 import Register from "../pages/Auth/Register";
 import PrivateRoute from "./PrivateRoute";
+import CropPredictor from "../pages/CropPredictor";
+import DiseaseDetector from "../pages/DiseaseDetector";
 
 export const router = createBrowserRouter([
   {
@@ -25,6 +27,14 @@ export const router = createBrowserRouter([
         {
             path: "/hire",
             element: <PrivateRoute><Hire></Hire></PrivateRoute> 
+        },
+        {
+          path:"/predict",
+          element: <CropPredictor></CropPredictor>
+        },
+        {
+          path:"/disease-detect",
+          element: <DiseaseDetector></DiseaseDetector>
         }
     ]
   },
