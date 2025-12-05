@@ -83,7 +83,8 @@ For a complete application, ensure your backend is running and accessible.
 
 * **[Link to your Backend Repository (if applicable)]**
 * **[Link to your Deployed Backend API (if applicable)]**
-
+* 
+backend live api: https://crop-mate-backend-2-predictions.onrender.com/
 ---
 
 ## 📂 Project Structure
